@@ -1,7 +1,13 @@
 class Solution(object):
     def isPalindrome(self, x):
-        x = str(x)
-        x2 = "".join(reversed(x))
-        return(x == x2)
+        if x < 0:
+            return False
 
-        
+        revd = 0
+        y = x
+        while y != 0:
+            ld = y % 10
+            revd = revd * 10 + ld
+            y //= 10
+
+        return revd == x
