@@ -11,6 +11,7 @@ This repository tracks my LeetCode progress as I solve problems and improve my D
 ## Language
 - Java
 - CPP
+- Python
 
 ## Profile
 [LeetCode](https://leetcode.com/u/Ashwell_Cherian_Giji/)
